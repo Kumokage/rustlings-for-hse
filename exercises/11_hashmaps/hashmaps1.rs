@@ -9,12 +9,13 @@ use std::collections::HashMap;
 fn fruit_basket() -> HashMap<String, u32> {
     // TODO: Declare the hash map.
     // let mut basket =
-
     // Two bananas are already given for you :)
+    let mut basket = HashMap::new();
     basket.insert(String::from("banana"), 2);
 
     // TODO: Put more fruits in your basket.
-
+    basket.insert(String::from("pear"), 2);
+    basket.insert(String::from("plum"), 3);
     basket
 }
 
